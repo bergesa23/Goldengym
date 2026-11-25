@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Oswald:wght@600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-gym-dark: #141619;
+  --color-gym-surface: #24282E;
+  --color-gym-orange: #F57C1F;
+  --color-gym-amber: #FF9A3C;
+  --color-gym-turf: #388E3C;
+  --color-gym-white: #F8F9FA;
+  --color-gym-gray: #A0A6B1;
+
+  --font-display: 'Oswald', sans-serif;
+  --font-sans: 'Inter', sans-serif;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-gym-dark);
+    color: var(--color-gym-white);
+    font-family: var(--font-sans);
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, .font-heading {
+    font-family: var(--font-display);
+    letter-spacing: 0.02em;
+  }
+}
