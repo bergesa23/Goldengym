@@ -85,7 +85,7 @@ export default function Footer() {
             </li>
             <li className="flex items-center gap-2.5">
               <Phone className="h-4 w-4 shrink-0 text-gym-orange" />
-              <span>+251 900 000 000</span>
+              <span>+251 984 688 063</span>
             </li>
             <li className="flex items-center gap-2.5">
               <Send className="h-4 w-4 shrink-0 text-gym-orange" />

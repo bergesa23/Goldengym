@@ -1,29 +1,29 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Oswald:wght@600;700&display=swap');
 @import "tailwindcss";
 
 @theme {
-  --color-gym-dark: #141619;
-  --color-gym-surface: #24282E;
-  --color-gym-orange: #F57C1F;
-  --color-gym-amber: #FF9A3C;
-  --color-gym-turf: #388E3C;
-  --color-gym-white: #F8F9FA;
-  --color-gym-gray: #A0A6B1;
+  --font-heading: "Oswald", sans-serif;
+  --font-sans: "Inter", sans-serif;
+  --color-gym-dark: #0f1115;
+  --color-gym-surface: #181c23;
+  --color-gym-orange: #f97316;
+  --color-gym-amber: #fbbf24;
+  --color-gym-turf: #15803d;
+  --color-gym-white: #f8fafc;
+  --color-gym-gray: #94a3b8;
 
-  --font-display: 'Oswald', sans-serif;
-  --font-sans: 'Inter', sans-serif;
+  --font-heading: "Oswald", "Impact", "Arial Narrow", sans-serif;
+  --font-sans: "Inter", "Segoe UI", "Roboto", sans-serif;
 }
 
 @layer base {
-  body {
-    background-color: #141619;
-    color: #F8F9FA;
-    font-family: 'Inter', sans-serif;
-    overflow-x: hidden;
+  html {
+    background-color: var(--color-gym-dark);
+    color: var(--color-gym-white);
+    font-family: var(--font-sans);
   }
 
   h1, h2, h3, .font-heading {
-    font-family: 'Oswald', sans-serif;
+    font-family: var(--font-heading);
     letter-spacing: 0.02em;
   }
 }
