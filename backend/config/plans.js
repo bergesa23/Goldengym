@@ -2,8 +2,8 @@ const PLANS = {
   daily: {
     id: 'daily',
     name: 'Daily Pass',
-    priceLabel: '150 ETB',
-    defaultAmountETB: 150,
+    priceLabel: '30-50 ETB',
+    defaultAmountETB: 30-50,
   },
   'fifteen-day': {
     id: 'fifteen-day',
@@ -14,7 +14,7 @@ const PLANS = {
   monthly: {
     id: 'monthly',
     name: '1 Month Standard',
-    priceLabel: '1000-1500 ETB',
+    priceLabel: '1000-30-500 ETB',
     defaultAmountETB: 1000,
   },
   'three-month': {

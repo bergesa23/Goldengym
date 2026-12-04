@@ -2,7 +2,7 @@ export const MEMBERSHIP_PLANS = [
   {
     id: 'daily',
     name: 'Daily Pass',
-    price: '150 ETB',
+    price: '30-50 ETB',
     period: '/ day',
     duration: '1 Day Access',
     popular: false,
@@ -32,7 +32,7 @@ export const MEMBERSHIP_PLANS = [
   {
     id: 'monthly',
     name: '1 Month Standard',
-    price: '1000-1500 ETB',
+    price: '1000-30-500 ETB',
     period: '/ month',
     duration: '30 Days Access',
     popular: false,
@@ -80,8 +80,8 @@ export const PLAN_RENEWAL_CONFIG = {
   daily: {
     id: 'daily',
     name: 'Daily Pass',
-    priceLabel: '150 ETB',
-    defaultAmountETB: 150,
+    priceLabel: '30-50 ETB',
+    defaultAmountETB: 30-50,
     durationDays: 1,
   },
   'fifteen-day': {
@@ -94,7 +94,7 @@ export const PLAN_RENEWAL_CONFIG = {
   monthly: {
     id: 'monthly',
     name: '1 Month Standard',
-    priceLabel: '1000-1500 ETB',
+    priceLabel: '1000-30-500 ETB',
     defaultAmountETB: 1000,
     durationMonths: 1,
   },
@@ -117,9 +117,10 @@ export const PLAN_RENEWAL_CONFIG = {
 export const TRAINING_PROGRAMS = [
   { id: 'resistance', name: 'Resistance Training' },
   { id: 'mixed-aerobics', name: 'Mixed Aerobics & Resistance' },
-  { id: 'turf-conditioning', name: 'Athletic & Turf Conditioning' },
+  { id: 'aerobics', name: 'Aerobics' },
   { id: 'weight-loss', name: 'Weight Loss & Cardio' },
-  { id: 'bodybuilding', name: 'Bodybuilding & Hypertrophy' },
+  { id: 'World Taekwondo', name: 'World Taekwondo' },
+  { id: 'yoga', name: 'Yoga' },
 ];
 
 export const FACILITY_ZONES = [

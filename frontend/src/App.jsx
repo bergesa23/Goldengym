@@ -1,3 +1,4 @@
+
 import { BrowserRouter, Routes, Route, Outlet } from 'react-router-dom';
 import Navbar from './components/layout/Navbar';
 import Footer from './components/layout/Footer';
@@ -7,6 +8,7 @@ import Contact from './pages/Contact';
 import SignUp from './pages/SignUp';
 import Login from './pages/Login';
 import Admin from './pages/Admin';
+import TraineePortal from './pages/TraineePortal';
 
 function PublicLayout() {
   return (
@@ -33,6 +35,7 @@ export default function App() {
         </Route>
 
         <Route path="/admin" element={<Admin />} />
+        <Route path="/trainee-portal" element={<TraineePortal />} />
       </Routes>
     </BrowserRouter>
   );

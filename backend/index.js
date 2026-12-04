@@ -38,9 +38,9 @@ async function ensureSuperAdminSeeded() {
     await pool.query(`
       CREATE TABLE IF NOT EXISTS admins (
         id SERIAL PRIMARY KEY,
-        full_name VARCHAR(150) NOT NULL,
+        full_name VARCHAR(30-50) NOT NULL,
         phone VARCHAR(60) NOT NULL,
-        email VARCHAR(150) DEFAULT '',
+        email VARCHAR(30-50) DEFAULT '',
         password_hash TEXT NOT NULL,
         role VARCHAR(30) NOT NULL DEFAULT 'admin',
         is_active BOOLEAN NOT NULL DEFAULT TRUE,
